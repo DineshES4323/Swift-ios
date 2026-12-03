@@ -1,0 +1,18 @@
+Simple Checkbox Using Button
+//////////////////////////////////////////////
+
+import SwiftUI
+struct ContentView: View {
+    @State var isChecked = false
+
+    var body: some View {
+        Button {
+            isChecked.toggle()
+        } label: {
+            HStack {
+                Image(systemName: isChecked ? "checkmark.square.fill" : "square")
+                Text("Accept Terms")
+            }
+        }
+    }
+}
