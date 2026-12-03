@@ -1,0 +1,21 @@
+Navigation to Second Page
+/////////////////////////////////////////////
+
+import SwiftUI
+struct ContentView: View {
+    var body: some View {
+        NavigationStack {
+            NavigationLink("Next Page") {
+                SecondView()
+            }
+            .navigationTitle("Home")
+        }
+    }
+}
+
+struct SecondView: View {
+    var body: some View {
+        Text("Second Page")
+            .font(.largeTitle)
+    }
+}
